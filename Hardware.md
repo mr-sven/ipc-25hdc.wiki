@@ -30,3 +30,12 @@
 | GND     | Ground                            |
 | LCR     | IR LED Control                    |
 | RST     | Module Reset                      |
+
+## RT5350 GPIO Pinout
+| Pin | Direction | Function                               |
+|----:|:---------:|----------------------------------------|
+|   0 |     in    | Button on network connector socket     |
+|  11 |    out    | IR-LED Enable                          |
+|  12 |    out    | Enable Camera (Reset)                  |
+|  13 |    out    | Yellow LED on network connector socket |
+|  14 |     in    | IR-Filter active on Cam                |
