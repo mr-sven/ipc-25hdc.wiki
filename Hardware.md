@@ -6,7 +6,7 @@
 | **Boot loader** | U-Boot                               |
 | **Vendor**      | supra Foto-Elektronik-Vertriebs-GmbH |
 | **GPL Source**  | http://gpl.supra-elektronik.com/     |
-| **CPU**         | Ralink RT5350F                       |
+| **CPU**         | [Ralink RT5350F](https://wikidevi.com/wiki/Ralink_RT5350) |
 | **Flash**       | Winbond W25Q64BV (64MBit, 8MByte)    |
 | **RAM**         | 32 Mbyte                             |
 
