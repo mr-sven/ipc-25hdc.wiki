@@ -39,3 +39,8 @@
 |  12 |    out    | Enable Camera (Reset)                  |
 |  13 |    out    | Yellow LED on network connector socket |
 |  14 |     in    | IR-Filter active on Cam                |
+
+## Serial Connection
+The TTL level is 3.3V.
+
+![](https://github.com/mr-sven/ipc-25hdc/raw/master/pictures/pinout.jpg)
