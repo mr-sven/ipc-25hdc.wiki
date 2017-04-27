@@ -1,4 +1,4 @@
-* [[Home|Home]]
+* [[Home]]
 * Hardware
     * Baseboard
     * Camera module
