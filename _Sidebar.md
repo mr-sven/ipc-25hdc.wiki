@@ -1,6 +1,6 @@
 * [[Home]]
-* Hardware
-    * Baseboard
-    * Camera module
-    * Pinout Camera Connector
-    * RT5350 GPIO Pinout
+* [[Hardware]]
+    * [[Baseboard|Hardware#baseboard]]
+    * [[Camera module|Hardware#camera-module]]
+    * [[Pinout Camera Connector|Hardware#pinout-camera-connector]]
+    * [[RT5350 GPIO Pinout|Hardware#rt5350-gpio-pinout]]
