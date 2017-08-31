@@ -7,3 +7,4 @@
     * [[Serial Connection|Hardware#serial-connection]]
 * [[Software]]
     * [[factory_mac_update|Software#factory_mac_update]]
+    * [[gpio|Software#gpio]]
