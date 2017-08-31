@@ -5,3 +5,5 @@
     * [[Pinout Camera Connector|Hardware#pinout-camera-connector]]
     * [[RT5350 GPIO Pinout|Hardware#rt5350-gpio-pinout]]
     * [[Serial Connection|Hardware#serial-connection]]
+* [[Software]]
+    * [[factory_mac_update|Software#factory_mac_update]]
