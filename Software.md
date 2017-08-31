@@ -14,3 +14,11 @@ Usage: factory_mac_update c - check NVRAM macs
 ```
 
 ## gpio
+
+The original `gpio` tool was modified to achieve the minimal functions for the IP Cam.
+
+```BASH
+Usage: gpio c <0|1> - disable or enable CAM
+       gpio l <0|1> - disable or enable Wire-LED
+       gpio i <0|1> - disable or enable IR LEDs
+```
