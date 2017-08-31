@@ -8,3 +8,5 @@
 * [[Software]]
     * [[factory_mac_update|Software#factory_mac_update]]
     * [[gpio|Software#gpio]]
+    * [[strace|Software#strace]]
+    * [[v4l2rtspserver|Software#v4l2rtspserver]]
