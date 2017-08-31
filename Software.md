@@ -45,6 +45,8 @@ The source is striped down to match the Cam features.
 * removed log4cpp
 * added AIT extension
 
+Change the frame rate will only work if the AIT extension is enabled.
+
 ```BASH
 v4l2rtspserver [-Q queueSize] [-I interface] [-P RTSP port] [-u unicast url] [-c]
                   [-t timeout] [-T] [-S[duration]] [-W width] [-H height] [-F fps]
