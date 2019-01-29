@@ -1,6 +1,6 @@
 # Custom made and modified tools
 
-## factory_mac_update
+## ~~factory_mac_update~~
 
 Due the fact that the custom MAC addresses are stored in the `config` partition of the NVRAM instead of the `factory` partition, I wrote this tool.
 
@@ -12,6 +12,8 @@ The goal is that the default kernel driver for Wifi and Ethernet will took the M
 Usage: factory_mac_update c - check NVRAM macs
        factory_mac_update u - update from NVRAM to factory
 ```
+
+Currently it is not working, single byte writes to the MTD Device "Factory" is not working.
 
 ## gpio
 
